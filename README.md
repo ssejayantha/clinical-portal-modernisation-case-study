@@ -103,7 +103,7 @@ These benefits are anticipated outcomes rather than measured production results.
 
 ### Academic Research
 
-- [Full Case Study Report (PDF)](06-case-study-report/clinical-portal-modernisation-report.pdf)
+- [Full Case Study Report (PDF)](06-case-study-report/Case%20study%20report%20Jayantha.pdf)
 - [Executive Summary](06-case-study-report/executive-summary.md)
 - [Academic References](references.md)
 
