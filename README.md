@@ -98,6 +98,57 @@ These benefits are anticipated outcomes rather than measured production results.
 - Technical Research
 - Project Implementation Planning
 
+
+## Project Documentation
+
+### Academic Research
+
+- [Full Case Study Report (PDF)](06-case-study-report/clinical-portal-modernisation-report.pdf)
+- [Executive Summary](06-case-study-report/executive-summary.md)
+- [Academic References](references.md)
+
+### Business Analysis
+
+- [Stakeholder Analysis](01-business-analysis/stakeholder-analysis.md)
+- [Problem Tree Analysis](01-business-analysis/problem-tree.md)
+- [Objective Tree Analysis](01-business-analysis/objective-tree.md)
+
+### Technical Architecture
+
+- [Option 1 - DevOps Modernisation](02-technical-architecture/option-1-devops-modernisation.md)
+- [Option 2 - Interoperability Architecture](02-technical-architecture/option-2-interoperability-architecture.md)
+- [Option 3 - Modular Re-Architecture](02-technical-architecture/option-3-modular-rearchitecture.md)
+
+### Strategic Evaluation
+
+- [SWOT Analysis](03-options-evaluation/swot-analysis.md)
+- [Cost-Benefit Analysis](03-options-evaluation/cost-benefit-analysis.md)
+- [Strategic Decision Matrix](03-options-evaluation/decision-matrix.md)
+- [Recommended Strategy](03-options-evaluation/recommendation.md)
+
+### Implementation Planning
+
+- [Implementation Roadmap](04-implementation-plan/implementation-roadmap.md)
+- [Success Criteria and KPIs](04-implementation-plan/success-criteria.md)
+- [RACI Matrix](04-implementation-plan/roles-and-responsibilities.md)
+
+### Risk Management
+
+- [Risk Register](05-risk-management/risk-register.md)
+- [Risk Assessment Matrix](05-risk-management/risk-matrix.md)
+- [Risk Mitigation Strategy](05-risk-management/risk-mitigation-strategy.md)
+
+## Academic Research and Portfolio Extensions
+
+The original academic report provides the foundation
+for this case study.
+
+Additional architecture diagrams, numerical assessments,
+KPI targets and governance artefacts are illustrative
+portfolio extensions, not verified organisational data
+or implemented production solutions.
+
+
 ## Author
 
 **Jayantha Kumara**
